@@ -1,0 +1,2 @@
+# -File-1-data-emai_columnar_units.json-The-16-Traditional-Emai-Columnar-Units-
+license": "CC-BY-4.0",     "structural_invariance_rule": "Each of the 16 columnar units maintains its exact 4-bit vertical structure across all cardinal orientations (South 0°, East 90°, North 180°, West 270°).",     "labe_self_repetition_rule": "When a columnar unit repeats or pairs with itself during permutation, it takes its traditional '-LABE' 
